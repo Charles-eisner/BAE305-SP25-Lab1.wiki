@@ -1,3 +1,3 @@
 Welcome to the BAE305-SP25-Lab1 wiki!
 
-Hello
+BAE 305 Lab 1 Report - Knowing your Instruments
