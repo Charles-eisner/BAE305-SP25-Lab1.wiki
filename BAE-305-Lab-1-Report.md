@@ -1,6 +1,7 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Knowing Your Instruments
 * By: Charlie Eisner and Jake Miller
+* Turned in on 1.31.2025
 
 # Summary
 The goal of this lab was to learn how to use different instruments and circuit components within the circuits lab, such as a digital multimeter (DMM) and electrolytic capacitor. However, the goal was not only to learn the use of these instruments but also to interpret their outputs in relation to theoretical circuitry knowledge, as well as mitigate errors in use and uncertainties in values. To begin, a digital multimeter was used to measure the resistance and capacitance of resistors and capacitors, respectively, and comparing those to the expected values. This same procedure was applied to measure voltage provided by a power supply. Finally, a function generator was used to compare AC frequency measurement methods. Ultimately, most measured values of resistance and capacitance were within expected tolerance, with the exception of the 22pF capacitor, which was skewed by the capacitance of the multimeter. Additionally, the third measured capacitor was found to be beyond tolerance. Frequency measurements were consistent among all methods, but there was a discrepancy between amplitude values of the DMM and oscilloscope, which was the result of the DMM measuring the root mean square (RMS) of the voltage output. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
@@ -52,6 +53,24 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |105Z|1 +80%, -20%|0.8-1.8|1.094|
 |102K|0.001 ± 10%|0.0009-0.0011|<p style="color:red">0.00137</p>|
 |22J|2.2*E-6 ± 5%|(20.9-23.1)E-6|<p style="color:red">330E-6</p>|
+
+**Power Supply Test**
+|Power Supply Set Voltage (V)|DMM Measured Voltage (V)|
+|----------|----------|
+|1.5|1.49|
+|7.0|6.99|
+|12.0|12.0|
+|3.3|3.392|
+|5.0|5.17|
+|12|11.98|
+
+**Oscilloscope Measurements and Frequency Test (Set at 2kHz)**
+|Measurement Method|Measured Amplitude (V)|Measured Frequency (kHz)|
+|----------|----------|----------|
+|Counting Squares|5.999|2|
+|Moveable Cursors|5.849|2|
+|Measurement Features|5.899|2.028|
+|DMM|3.975V|2.005|
 
 
 # Discussion
