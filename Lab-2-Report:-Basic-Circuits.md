@@ -34,56 +34,68 @@ Or perhaps a nicer smaller, centered image like this (using html):
 
 # Test Equipment
 1. Fluke 87 V DMM
-2. Oscilloscope Tektronix TS2012
-3. Function Generator
-4. Power Supply
+2. Power Supply
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
 
-If your lab requires code then this sections should be the one that describes the code. Like this:
-```c++
-void recvWithEndMarker() {
-    static byte ndx = 0;
-    char endMarker = '\n';
-    char rc;
-    
-    while (mySerial.available() > 0 && newData == false) {
-        rc = mySerial.read();
 
-        if (rc != endMarker) {
-            receivedChars[ndx] = rc;
-            ndx++;
-            if (ndx >= numChars) {
-                ndx = numChars - 1;
-            }
-        }
-        else {
-            receivedChars[ndx] = '\0'; // terminate the string
-            ndx = 0;
-            newData = true;
-        }
-    }
-}
-```
+
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+The results obtained for Part 1 of this lab are shown in the table below.
 
-**Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
-|----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
+**Series Resistance Values**
+|Resistance (&Omega;)|Measured Voltage Drop (V)|
+|----------|----------|
+|1000|1.197|
+|2200|2.670|
+|5100|6.125|
+
+The measured current through the resistors was 1.23mA
    
-2. The results obtained for step 1.2 of this lab are shown in the table below.
+2. The results obtained for Part 2.1 of this lab are shown in the table below.
 
-**Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
+**Measured Currents**
+|Current Label|Current Measured (mA)|
+|----------|----------|
+|I<sub>1</sub>|1.83|
+|I<sub>2/3</sub>|0.18|
+|I<sub>4</sub>|0.00165<sup>***</sup>|
+|I<sub>5</sub>/I<sub>L</sub>|1.65|
+
+<sup>***</sup>Designates the value measured after switching the ammmeter to &mu;A
+
+
+3. The results obtained for part 2.2 of this lab are shown in the table below.
+
+**Voltage Comparisons**
+|Voltage|Measured Voltage (V)|Calculated Voltage(V)|
+|-----------|----------|----------|
+|V<sub>1</sub>|8.43|8.601|
+|V<sub>2</sub>|3.555|3.924|
+|V<sub>3</sub>|3.555|3.608|
+|V<sub>4</sub>|3.555|3.63|
+
+
+**Power Calculations**
+|Circuit Element|Calculated Power(mW)|
+|----------|----------|
+|Source|2.196|
+|R<sub>1</sub>|1.54|
+|R<sub>2/3</sub>|0.6399|
+|R<sub>4</sub>|0.05830|
+|R<sub>5</sub>|5.865|
+
+4. The results obtained for part 2.3 of this lab are shown in the table below.
+
+**Thevenin & Norton Equivalents**
+||Measured Value|Calculated Value|
 |----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+|V<sub>th</sub>|9.69V|9.518V|
+|I<sub>n</sub>|2.60mA|2.505mA|
+|R<sub>th</sub>|3745&Omega;|3799&Omega;|
+
+
+
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
