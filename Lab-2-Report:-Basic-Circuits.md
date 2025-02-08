@@ -1,24 +1,33 @@
 # Laboratory Report for Lab 2 of BAE305 Spring 2024
 # Lab 2 – Basic Circuits
 * By: Jake Miller and Charlie Eisner
-* Turned in: 
+* Turned in: 2/8/25
 
 # Summary
 
+The objective of this lab was to further develop our laboratory skills and continue translating the circuit theory we have learned into application. Specifically, we explored some of the fundamental laws of circuitry, namely Kirchoff’s Voltage Law (KVL), Kirchoff’s Current Law (KCL), and Ohm’s law.  We also explored the concepts of Thevenin voltage and resistance, as well as superposition. To begin, we learned to solder by building a simple circuit of series resistors together, which we used to measure voltage drops over the resistors and prove KVL. We then built a circuit of parallel resistors to test the rest of the aforementioned topics by measuring voltage drops over resistors in parallel, the currents going through each resistor, and Thevenin voltage and resistance equivalents. Ultimately, we found all laws upheld their arguments within a reasonable error that may have been introduced by components and the practices of novice engineers. 
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+
+- Digital Multimeter (DMM)
+- DC Power Supply
+- Soldering Station
+- Solder
+- Solder protoboard
+- 1k&omega; resistor
+- 2 x 2.2k&omega; resistor
+- 4.7 k&omega; resistor
+- 5.1k&omega; resistor
+- 6.8k&omega; resistor
+- 15k&omega; resistor
+- 220k&omega; resistor
+
+
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
+To understand and verify the mathematical laws describing circuit analysis, this lab required the assembly of two circuits: one series and one parallel. First, the series circuit was assembled using the solder protoboard and soldering station. Three resistors, 1K (R<sub>1</sub>), 2.2K (R<sub>2</sub>), and 5.1k (R<sub>3</sub>), were arranged on the protoboard such that one end of both R<sub>1</sub> and R<sub>1</sub> shared a column on the protoboard. This was repeated to connect R<sub>2</sub> and R<sub>3</sub>. See Figure 1. The resistor wires were pulled through the bottom of the board so that the resistors were as close to the board as possible. The board was then flipped, and the ends of each resistor were soldered to the copper bases of each hole. To solder, the soldering tool was heated to 523 degrees F. The soldering tool was pressed to both the wire and copper base to heat them. After a few seconds, a piece of tin solder was pressed to the wire and base to complete the solder. This proved unsuccessful, so the solder was instead placed directly to the tool to heat the solder, the melted tin was then scraped down towards the wire and base to complete the solder. This was completed with varying degrees of success, with some spreading beyond the desired base and wire. The resulting circuit can be seen in Figure 2. The circuit was then connected to the DC power supply set to 10V by power supply alligator clip wires connecting from the DC ports to the R<sub>1</sub> and R<sub>3</sub> wire ends not sharing a column with R<sub>2</sub>. 
 
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
+Second, a parallel circuit was assembled on a breadboard. Five resistors, 4.7k (R<sub>1</sub>), 6.8k (R<sub>2</sub>), 15k (R<sub>3</sub>), 220k (R<sub>4</sub>), 2.2k (R<sub>5</sub>), were placed within the breadboard in accordance with the provided circuit diagram. See Figure 3. One end of R<sub>1</sub>, R<sub>2</sub>, R<sub>4</sub>, and R<sub>5</sub> were all placed along the same column so that they would be connected within the board. R<sub>2</sub> and R<sub>3</sub> shared a column so that they would be in series, the R<sub>3</sub>, R<sub>4</sub>, and R<sub>5</sub> were connected to the same column to complete the parallel paths of R<sub>2</sub>+R<sub>3</sub>, R<sub>4</sub>, and R<sub>5</sub>. Wires were placed in the column with only R<sub>1</sub> as well as the column with R<sub>3</sub>, R<sub>4</sub>, and R<sub>5</sub>, to be connection points to the DC power supply. The supply was set to 12V and connected to the open wires using the alligator clip ends of the supply output wires. The completed circuit can be seen in Figure 3. Lastly, to set up the circuit for the analysis of Thevenin calculations, R<sub>5</sub> was removed from the circuit. Later to measure the Thevenin resistance, R<sub>5</sub> was replaced by two wires connected to where R<sub>5</sub> was originally attached, brought together on a separate column, and the power supply was removed. For the Thevenin circuit with R<sub>5</sub> replaced by the closing wires, see figure 4. 
 
 ![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
 *Caption goes here*
@@ -38,6 +47,15 @@ Or perhaps a nicer smaller, centered image like this (using html):
 
 # Test Procedures
 
+To test and understand the mathematical laws governing circuits, the assembled circuits were analyzed empirically using the DMM. Test procedures were broken down into different parts of the lab: part 1, part 2.1, part 2.2, part 2.3.  Part one uses the series circuit, parts 2.1 and 2.2 use the parallel circuit, and part 2.3 uses the Thevenin circuit derived from the parallel circuit. Before beginning part one, each resistor was checked to ensure that the resistance value was within tolerance. Similar to the first lab, this was done by comparing the expected value determined by the color bars printed on the resistor, to the DMM measured resistance when the resistor is measured end to end when free from a circuit.  
+
+For part one, the DMM was used to measure the voltage drop for each element and the current for the whole circuit. First, to measure the voltage drop for each resistor, the DMM was set to DC voltage and then placed in parallel with each resistor. This was accomplished by clamping the DMM to the wires on each end of the resistor while keeping the resistor in the powered circuit. This was performed for each resistor and their voltage drop values were recorded. To measure the current of the circuit, the DMM was added in series to the resistors within the circuit. This was done by adding in the DMM before the first resistor, attaching the DCPS positive output directly to one DMM clamp and the second DMM clamp connecting the DCPS to the circuit. The second DCPS output remained connected to R<sub>3</sub> to close the circuit. The current was read from the DMM set to read mA DC and recorded. 
+
+For Part 2.1, the DMM was used to measure the current through each resistor of the parallel circuit. R<sub>1</sub>, which was in series with the other resistors, was measured the same way the current was found for part one, with the DMM placed in series between the voltage source and the first end of R<sub>1</sub>. The end of R<sub>1</sub> connected to the DMM was removed from the breadboard to ensure the current did not branch through an unwanted column. The current from the DMM on mA DC was read and recorded. This DMM setting was maintained for measuring all resistors. R<sub>2</sub> and R<sub>3</sub> were measured together since they were in parallel with R<sub>4</sub> and R<sub>5</sub>, but in series with each other, meaning they would have the same current. To insert the DMM in series with the resistors, the ends of each resistor that were in the same column (the ends connecting R<sub>2</sub> and R<sub>3</sub> in series) were removed from the breadboard. The DMM was attached to these open ends closing the circuit. See Figure 5. The current was again read and recorded. For R<sub>4</sub> the end connecting the resistor to the column starting the parallel branching was removed and replaced by a small simple wire. The DMM was connected to the open end of this wire and the free end of R<sub>4</sub> to close the circuit with the DMM in series with R<sub>4</sub>. The current was measured and recorded. The same process for R<sub>4</sub> was repeated to get the measurement for R<sub>5</sub>.  
+
+Part 2.2 required the measurement of the voltage drop across each resistor. This voltage drop was then to be compared to a calculated voltage drop found from Ohm’s law. The voltage drop across each resistor was found by placing the DMM in parallel with the desired resistor, much the same as in part one. Each voltage was measured in DC and recorded. The calculated voltage drops were found by multiplying the known resistor values by the current found in part 2.1 Again R<sub>2</sub> and R<sub>3</sub> were paired together under one voltage. It was here that it was noted that the calculated voltage for R<sub>4</sub> was much too high. The measured voltage drop was the same as the voltage drops across R<sub>2/3</sub> and R<sub>5</sub>, which is expected of parallel voltages. The calculated R<sub>4</sub>, however, was double what it should have been. In recognizing this, the current across R<sub>4</sub> was measured again using the procedure in part 2.1. This time, however, the DMM was set to μA DC. This allowed for a more accurate reading of the current, as the mA measurement was not specific enough to reflect an accurate measurement.  
+
+Lastly, for part 2.3, the Thevenin circuit was created by modifying the parallel circuit as outlined in the assembly procedures. The Thevenin voltage was measured by placing the DMM in parallel with R<sub>4</sub>, as the parallel branches have a constant voltage. The Norton current was measured by setting the DMM to mA DC and leaving the DMM where it was for the voltage, creating a short circuit reflective of the Norton current. To measure the Thevenin resistance, the circuit was further manipulated as specified in the assembly procedure. The Thevenin resistance was measured across R<sub>4</sub> by connecting to each end of the resistor. Each measurement was recorded. These measured values were then compared to calculated values determined by mathematical circuit analysis. The Thevenin resistance was found by calculating the effective resistance of the circuit with R<sub>5</sub> and the voltage source removed relative to the open terminals created by the removal of R<sub>5</sub>. The Thevenin voltage was calculated by finding the voltage across the parallel components. This voltage was found by subtracting the calculating the voltage drop across R<sub>1</sub> from the voltage provided at the source. Lastly, the Norton current was calculated using Ohm’s law and the calculated Thevenin resistance and voltage. For the calculations see Figure 6. 
 
 
 # Test Results
@@ -71,9 +89,9 @@ The measured current through the resistors was 1.23mA
 |Voltage|Measured Voltage (V)|Calculated Voltage(V)|
 |-----------|----------|----------|
 |V<sub>1</sub>|8.43|8.601|
-|V<sub>2</sub>|3.555|3.924|
-|V<sub>3</sub>|3.555|3.608|
-|V<sub>4</sub>|3.555|3.63|
+|V<sub>2/3</sub>|3.555|3.924|
+|V<sub>4</sub>|3.555|3.608|
+|V<sub>5</sub>|3.555|3.63|
 
 
 **Power Calculations**
@@ -95,21 +113,37 @@ The measured current through the resistors was 1.23mA
 |R<sub>th</sub>|3745&Omega;|3799&Omega;|
 
 
-
-
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
-
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+**Kirchoff's Current Law**
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Kirchoff’s Current Law states that the sum of the currents going into a node must be the same as the sum of the currents going out of the node. This concept is tested in part 2.1, where we measured currents through each branch of the circuit. Using the following equation
 
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+I<sub>s</sub> - I<sub>2/3</sub> - I<sub>4</sub> - I<sub>5</sub> = 0
+
+we found the difference to be negligible. (-0.003 mA). Thus, KCL was upheld. 
+
+**Kirchoff's Voltage Law**
+
+Kirchoff’s Voltage Law states that the sum of the voltage drops around any closed loops must be zero. This concept is also tested in part 2.1, where we measured the voltage drops over each branch of the circuit. Taking the source to be an active element and all resistors to be passive elements, we used the following equations:
+
+V<sub>s</sub> - V<sub>R1</sub> = V<sub>i</sub>
+Where i = R<sub>2/3</sub>, V<sub>4</sub>, V<sub>5</sub>
+
+We found this to be true within reasonable error for all loops tested. Thus, KVL was upheld. 
+
+**Power and Energy**
+
+In Part 2.2, we calculated power dissipation in each component and compared to the power generated by the source to see if energy was conserved. Using the following procedure, 
+
+&Psi;<sub>s</sub> - &Sigma;&Psi;<sub>R<sub>i</sub></sub> = 0
+
+We found the difference to be negligible (3.2 &mu;W). Thus, the power supplied was dissipated completely by the circuit components. Energy is conserved. 
+
+**Thevenin Equivalents**
+
+In essence, the Thevenin equivalent voltage, resistance, and current is a simplification of a circuit to be used when connecting a load to the circuit. In part 2.3, we rearranged the circuit by removing the load (R<sub>5</sub>) to measure and calculate these values and found all measured values to be within reasonable error of the corresponding calculated values. 
+
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
-
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, we accomplished our goal of experimentally proving some of the most fundamental laws of circuitry and concomitantly improved our lab techniques. By analyzing both the series and parallel circuits constructed, we found the sum of the closed loop voltages to be zero, proving KVL. Next, we measured the currents through the parallel circuit and found the sum of the currents entering and exiting the nodes to be the same, proving KCL. During this analysis, we also learned to use the &mu;A setting on the DMM when measuring smaller currents to get the most accurate results. Then, we confirmed energy was conserved by doing a power analysis of the circuit. Finally, we proved Thevenin’s Theorem to be true by measuring the Thevenin equivalents and comparing them to the values calculated using the circuit diagram. This lab was an excellent way to link circuit theory with application. 
