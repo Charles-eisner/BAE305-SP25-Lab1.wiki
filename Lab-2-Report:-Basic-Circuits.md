@@ -9,36 +9,35 @@ The objective of this lab was to further develop our laboratory skills and conti
 
 # Materials
 
-- Digital Multimeter (DMM)
-- DC Power Supply
 - Soldering Station
 - Solder
 - Solder protoboard
-- 1k&omega; resistor
-- 2 x 2.2k&omega; resistor
-- 4.7 k&omega; resistor
-- 5.1k&omega; resistor
-- 6.8k&omega; resistor
-- 15k&omega; resistor
-- 220k&omega; resistor
+- 1k&Omega; resistor
+- 2 x 2.2k&Omega; resistor
+- 4.7 k&Omega; resistor
+- 5.1k&Omega; resistor
+- 6.8k&Omega; resistor
+- 15k&Omega; resistor
+- 220k&Omega; resistor
 
 
 
 # Assembly Procedures
 To understand and verify the mathematical laws describing circuit analysis, this lab required the assembly of two circuits: one series and one parallel. First, the series circuit was assembled using the solder protoboard and soldering station. Three resistors, 1K (R<sub>1</sub>), 2.2K (R<sub>2</sub>), and 5.1k (R<sub>3</sub>), were arranged on the protoboard such that one end of both R<sub>1</sub> and R<sub>1</sub> shared a column on the protoboard. This was repeated to connect R<sub>2</sub> and R<sub>3</sub>. See Figure 1. The resistor wires were pulled through the bottom of the board so that the resistors were as close to the board as possible. The board was then flipped, and the ends of each resistor were soldered to the copper bases of each hole. To solder, the soldering tool was heated to 523 degrees F. The soldering tool was pressed to both the wire and copper base to heat them. After a few seconds, a piece of tin solder was pressed to the wire and base to complete the solder. This proved unsuccessful, so the solder was instead placed directly to the tool to heat the solder, the melted tin was then scraped down towards the wire and base to complete the solder. This was completed with varying degrees of success, with some spreading beyond the desired base and wire. The resulting circuit can be seen in Figure 2. The circuit was then connected to the DC power supply set to 10V by power supply alligator clip wires connecting from the DC ports to the R<sub>1</sub> and R<sub>3</sub> wire ends not sharing a column with R<sub>2</sub>. 
 
+![Lab 2 solder board resistor](https://github.com/user-attachments/assets/320fa5a2-72f6-4cdd-9ae1-16a143cbf770)
+Figure 1: Protoboard with resistors in series
+
+![Lab 2 solder](https://github.com/user-attachments/assets/71a3a138-1ec3-4332-b1d6-a5db36238671)
+Figure 2: Protoboard with soldered resistors
+
 Second, a parallel circuit was assembled on a breadboard. Five resistors, 4.7k (R<sub>1</sub>), 6.8k (R<sub>2</sub>), 15k (R<sub>3</sub>), 220k (R<sub>4</sub>), 2.2k (R<sub>5</sub>), were placed within the breadboard in accordance with the provided circuit diagram. See Figure 3. One end of R<sub>1</sub>, R<sub>2</sub>, R<sub>4</sub>, and R<sub>5</sub> were all placed along the same column so that they would be connected within the board. R<sub>2</sub> and R<sub>3</sub> shared a column so that they would be in series, the R<sub>3</sub>, R<sub>4</sub>, and R<sub>5</sub> were connected to the same column to complete the parallel paths of R<sub>2</sub>+R<sub>3</sub>, R<sub>4</sub>, and R<sub>5</sub>. Wires were placed in the column with only R<sub>1</sub> as well as the column with R<sub>3</sub>, R<sub>4</sub>, and R<sub>5</sub>, to be connection points to the DC power supply. The supply was set to 12V and connected to the open wires using the alligator clip ends of the supply output wires. The completed circuit can be seen in Figure 3. Lastly, to set up the circuit for the analysis of Thevenin calculations, R<sub>5</sub> was removed from the circuit. Later to measure the Thevenin resistance, R<sub>5</sub> was replaced by two wires connected to where R<sub>5</sub> was originally attached, brought together on a separate column, and the power supply was removed. For the Thevenin circuit with R<sub>5</sub> replaced by the closing wires, see figure 4. 
 
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
-*Caption goes here*
+![Lab 2 breadborad wiring](https://github.com/user-attachments/assets/089cc1a6-e0e1-4831-81f8-827d95a709d8)
+Figure 3: Breadboard with resistors wired in parallel
 
-Or perhaps a nicer smaller, centered image like this (using html):
-<p align="center">
-<img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
-</p>
-<p align="center">
-  <em>Caption goes here too</em>
-</p>
+![Lab 2 breadboard thevenin](https://github.com/user-attachments/assets/c4a5ce51-3262-4d65-8faa-ac53a1e9f243)
+Figure 4: Breadboard with parallel circuit modified for measurement of Thevenin resistance
 
 
 # Test Equipment
@@ -52,6 +51,9 @@ To test and understand the mathematical laws governing circuits, the assembled c
 For part one, the DMM was used to measure the voltage drop for each element and the current for the whole circuit. First, to measure the voltage drop for each resistor, the DMM was set to DC voltage and then placed in parallel with each resistor. This was accomplished by clamping the DMM to the wires on each end of the resistor while keeping the resistor in the powered circuit. This was performed for each resistor and their voltage drop values were recorded. To measure the current of the circuit, the DMM was added in series to the resistors within the circuit. This was done by adding in the DMM before the first resistor, attaching the DCPS positive output directly to one DMM clamp and the second DMM clamp connecting the DCPS to the circuit. The second DCPS output remained connected to R<sub>3</sub> to close the circuit. The current was read from the DMM set to read mA DC and recorded. 
 
 For Part 2.1, the DMM was used to measure the current through each resistor of the parallel circuit. R<sub>1</sub>, which was in series with the other resistors, was measured the same way the current was found for part one, with the DMM placed in series between the voltage source and the first end of R<sub>1</sub>. The end of R<sub>1</sub> connected to the DMM was removed from the breadboard to ensure the current did not branch through an unwanted column. The current from the DMM on mA DC was read and recorded. This DMM setting was maintained for measuring all resistors. R<sub>2</sub> and R<sub>3</sub> were measured together since they were in parallel with R<sub>4</sub> and R<sub>5</sub>, but in series with each other, meaning they would have the same current. To insert the DMM in series with the resistors, the ends of each resistor that were in the same column (the ends connecting R<sub>2</sub> and R<sub>3</sub> in series) were removed from the breadboard. The DMM was attached to these open ends closing the circuit. See Figure 5. The current was again read and recorded. For R<sub>4</sub> the end connecting the resistor to the column starting the parallel branching was removed and replaced by a small simple wire. The DMM was connected to the open end of this wire and the free end of R<sub>4</sub> to close the circuit with the DMM in series with R<sub>4</sub>. The current was measured and recorded. The same process for R<sub>4</sub> was repeated to get the measurement for R<sub>5</sub>.  
+
+![Lab 2 current measurements](https://github.com/user-attachments/assets/b3237d82-36b2-421f-9bc6-61dc6be8cf7a)
+Figure 5: DMM measuring current in series with resistors
 
 Part 2.2 required the measurement of the voltage drop across each resistor. This voltage drop was then to be compared to a calculated voltage drop found from Ohm’s law. The voltage drop across each resistor was found by placing the DMM in parallel with the desired resistor, much the same as in part one. Each voltage was measured in DC and recorded. The calculated voltage drops were found by multiplying the known resistor values by the current found in part 2.1 Again R<sub>2</sub> and R<sub>3</sub> were paired together under one voltage. It was here that it was noted that the calculated voltage for R<sub>4</sub> was much too high. The measured voltage drop was the same as the voltage drops across R<sub>2/3</sub> and R<sub>5</sub>, which is expected of parallel voltages. The calculated R<sub>4</sub>, however, was double what it should have been. In recognizing this, the current across R<sub>4</sub> was measured again using the procedure in part 2.1. This time, however, the DMM was set to μA DC. This allowed for a more accurate reading of the current, as the mA measurement was not specific enough to reflect an accurate measurement.  
 
