@@ -1,7 +1,7 @@
 # Laboratory Report for Lab 2 of BAE305 Spring 2024
 # Lab 2 – Basic Circuits
 * By: Jake Miller and Charlie Eisner
-* Turned in: 2/8/25
+* Turned in: 2/9/25
 
 # Summary
 
@@ -59,6 +59,8 @@ Part 2.2 required the measurement of the voltage drop across each resistor. This
 
 Lastly, for part 2.3, the Thevenin circuit was created by modifying the parallel circuit as outlined in the assembly procedures. The Thevenin voltage was measured by placing the DMM in parallel with R<sub>4</sub>, as the parallel branches have a constant voltage. The Norton current was measured by setting the DMM to mA DC and leaving the DMM where it was for the voltage, creating a short circuit reflective of the Norton current. To measure the Thevenin resistance, the circuit was further manipulated as specified in the assembly procedure. The Thevenin resistance was measured across R<sub>4</sub> by connecting to each end of the resistor. Each measurement was recorded. These measured values were then compared to calculated values determined by mathematical circuit analysis. The Thevenin resistance was found by calculating the effective resistance of the circuit with R<sub>5</sub> and the voltage source removed relative to the open terminals created by the removal of R<sub>5</sub>. The Thevenin voltage was calculated by finding the voltage across the parallel components. This voltage was found by subtracting the calculating the voltage drop across R<sub>1</sub> from the voltage provided at the source. Lastly, the Norton current was calculated using Ohm’s law and the calculated Thevenin resistance and voltage. For the calculations see Figure 6. 
 
+![Lab 2 Thevenin calculations](https://github.com/user-attachments/assets/56d7b047-4367-4af2-8ff0-1cb3ee042bd9)
+Figure 6: Thevenin Calculations
 
 # Test Results
 The results obtained for Part 1 of this lab are shown in the table below.
