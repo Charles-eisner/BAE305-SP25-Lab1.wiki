@@ -4,17 +4,25 @@
 
 By: Jake Miller & Charlie Eisner
 
-Turned in on 
+Turned in on 2/16/2025
 
 ## Introduction
 
+While simple circuits with components like resistors and capacitors have become familiar to us, most real-world applications demand the use of more complex elements, such as the transistor, which is the quintessential component of modern computing. That said, this lab aims to demonstrate a straightforward application of diodes and transistors while developing our efficiency in taking circuit measurements. We first took measurements on a simple series circuit with a switch and an LED, then introduced the transistor and demonstrated its ability to function as a simple switch. For the latter part of the lab, we introduced a potentiometer to the base branch of the transistor to demonstrate its ability to provide variable current gain under different loads, essentially revealing its current-controlling abilities that make it such a powerful tool.
+
 ## Materials
 • Resistors: 2.2Ω, 270Ω, 1kΩ 
+
 • An LED (any type) 
+
 • A sliding switch (from the Sparkfun inventor’s kit) -- Did not have so replaced with wire
+
 • An electric motor (from the Sparkfun inventor's kit) 
+
 • A NTE 125 diode 
+
 • A 1kΩ trimmer potentiometer 
+
 • A TIP31C transistor
 
 ## Methods
@@ -79,3 +87,5 @@ Table 4: Measured and calculated values corresponding to circuit 4
 ## Discussion
 
 ## Conclusion
+
+Given these results, we can conclude that transistors are capable of functioning not only as simple switches, but also as current control devices. The switch capability was demonstrated in circuit 2 when the switch through the base of the transistor dictated whether or not current flowed through the collector. While we did have the measuring errors as described in the results, the variable gain/current control capability was still adequately demonstrated in circuits 3 and 4—especially circuit 4. As the motor began to spin at a faster rate, the current was an order of magnitude greater than the current through the LED. Overall, these demonstrations were extremely helpful in taking our knowledge of transistors beyond the classroom.
