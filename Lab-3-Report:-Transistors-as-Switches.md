@@ -56,6 +56,7 @@ Figure 6: Circuit 4 wired with motor and diode
 
 ### Test Equipment
 • A Digital Multimeter (DMM) 
+
 • A DC Power supply (DCPS) 
 
 ### Test Procedures
@@ -64,7 +65,7 @@ Before beginning the test procedures, each resistor was checked to ensure it was
 ![Lab 3 figure 7](https://github.com/user-attachments/assets/4ac0c9da-e09e-4817-adf9-2e4ecf9ec5c8)
 Figure 7: DMM inserted into series with circuit to measure current through base resistor
 
-For the first circuit, the test points T2 and T3 were on each end of the LED. Voltage drops were measured across the resistor, LED, and switch.  The current was measured through the LED. These measurements were taken with both the switch open and closed. See the results on table 1. The second circuit measured test points T2, T3, T5, and T6. T2 and T3 were on each side of the LED and T5 and T6 were across the 1k resistor on the base branch. Voltage drop was measured across the collector resistor, the LED, the base resistor, and the switch. Currents through the LED and base resistor were measured. These measurements were taken both when the switch was on and off. See table 2 for the results of these measurements. The third circuit measured all the same points as circuit 2 except the switch. This circuit utilized the potentiometer to regulate the flow of current through the circuit. Measurements were taken at four points, a dim, midpoint 1, midpoint 2, and full brightness. The voltage values used for these points were determined by analyzing voltage readings from T2. The potentiometer was spun to each extreme, the dim was based on visibility rather than the full turn, and the T2 voltages were recorded at those points for dim and bright. The midpoints were calculated and recorded for T2. The voltage at T2 was set, then each of the measurements were taken. The T2 exact voltages for the midpoints were difficult to obtain spinning the potentiometer, so close values were taken, and the table values were adjusted accordingly. Lastly, the gain was calculated by dividing the LED current by the base resistor current. The measured values are recorded in table 3. Lastly, for circuit 4, the same procedure was followed as for circuit 3. Notably, the motor replaces the LED. The same method to determine midpoints was used for circuit 4. During the current measurement of midpoint 1, the AC current was accidentally measured in place of the DC current. The Gain was calculated by dividing the motor current by the base resistor current. All measurements for circuit 4 were recorded on table 4. The lab procedure does indicate that T6 rather than T2 was meant to be used to determine midpoints and act as the independent variable. This error was not noticed until data analysis and therefore was too late to correct as this analysis was performed after the lab was completed. 
+For the first circuit, the test points T2 and T3 were on each end of the LED. Voltage drops were measured across the resistor, LED, and switch.  The current was measured through the LED. These measurements were taken with both the switch open and closed. See the results on table 1. The second circuit measured test points T2, T3, T5, and T6. T2 and T3 were on each side of the LED and T5 and T6 were across the 1k resistor on the base branch. Voltage drop was measured across the collector resistor, the LED, the base resistor, and the switch. Currents through the LED and base resistor were measured. These measurements were taken both when the switch was on and off. See table 2 for the results of these measurements. The third circuit measured all the same points as circuit 2 except the switch. This circuit utilized the potentiometer to regulate the flow of current through the circuit. Measurements were taken at four points, a dim, midpoint 1, midpoint 2, and full brightness. The voltage values used for these points were determined by analyzing voltage readings from T2. The potentiometer was spun to each extreme, the dim was based on visibility rather than the full turn, and the T2 voltages were recorded at those points for dim and bright. The midpoints were calculated and recorded for T2. The voltage at T2 was set, then each of the measurements were taken. The T2 exact voltages for the midpoints were difficult to obtain spinning the potentiometer, so close values were taken, and the table values were adjusted accordingly. Lastly, the gain was calculated by dividing the LED current by the base resistor current. The measured values are recorded in table 3. Lastly, for circuit 4, the same procedure was followed as for circuit 3. Notably, the motor replaces the LED. The same method to determine midpoints was used for circuit 4. During the current measurement of midpoint 1, the AC current was accidentally measured in place of the DC current. The Gain was calculated by dividing the motor current by the base resistor current. All measurements for circuit 4 were recorded on table 4. The lab procedure does indicate that the T6 voltage rather than T2 was meant to be used to determine midpoints and act as the independent variable. This error was not noticed until data analysis and therefore was too late to correct. Measurements from tables 3 and 4 were condensed into tables 5 and 6, respectively, both of which are visualized in figures 7 and 8. Figure 7 includes two sets of graphs, one set using T6 as the independent variable to demonstrate the error that was made, and the other set using T2 as the independent variable.
 
 ## Results
 
@@ -84,8 +85,54 @@ Table 3: Measured and calculated values corresponding to circuit 3
 
 Table 4: Measured and calculated values corresponding to circuit 4
 
+![image](https://github.com/user-attachments/assets/cf49cb66-7373-4ba6-965a-6f432486e314)
+
+Table 5: Condensed data from circuit 3
+
+![image](https://github.com/user-attachments/assets/287cc15c-b13c-47f0-9b0b-7ab701df0e65)
+
+Figure 7: Graphical representations of table 5. Note that T2 was the true independent variable. Measurements with respect to T6 were included, as this is what should have been varied in the lab.
+
+
+![image](https://github.com/user-attachments/assets/635f13bf-4284-4f01-98b3-6e07ec83bc6b)
+
+Table 6: Condensed data from circuit 4. Note that the red data points indicate where measurements were taken in AC rather than DC.
+
+![image](https://github.com/user-attachments/assets/f8c8cf84-e0cd-48eb-916e-fe81cb81801c)
+
+Figure 8: Graphical representations of Table 6. Data points at T2 = 4.69V were measured in AC and are thus not representative of the trends seen in the rest of the graphs.
+
+
 ## Discussion
+
+### Comparing Current Through the LED in Circuits 1 and 2 
+
+ 
+
+We found that in both circuit 1 and circuit 2, the closed-switch current in the LED was the same at ~11.5mA, while the open-switch current was zero for both, despite the LED being directly connected to a separate voltage source and ground. These measurements illustrate the ability of the transistor to function as a switch, as current only flowed through the LED when the switch in the base branch of the transistor was closed.  
+
+ 
+
+### Operating in the Saturation Region for Circuit 2  
+
+ 
+
+We found the collector-emitter voltage drop (VCE) across the transistor in circuit 2 to be 0.018V when the switch was closed and the LED was on. Meanwhile, the collector current (Ic), which was the current through the LED, was 11.5mA. The saturation region includes the set of VCE  and Ic values where the transistor is fully on, allowing it to function essentially as a switch with a tiny voltage drop and no current control. A visual of this region can be found in figure 9. The measured VCE is negligible, and the current measured is that of the closed switch current through the LED in circuit 1. Thus, we can assume the transistor operates in the saturation region when the switch in circuit 2 is closed. 
+
+ 
+
+![image](https://github.com/user-attachments/assets/3bf2fbd9-2906-4493-851c-bd30f57e198f)
+
+Figure 9: Regions of transistor operation. https://electronics.stackexchange.com/questions/220731/output-resistance-of-a-bjt-in-saturation 
+
+ 
+
+### Comparing V<sub>ce</sub> and I<sub>c</sub> of the LED and Motor 
+
+ 
+
+When comparing the voltage drops over the maximum brightness LED and the full throttle motor, we found the voltage drop over the motor (0.165V) to be significantly greater than that of the LED (0.024V). Meanwhile, the difference between the currents through each component was even larger, with a current of 11.4 mA flowing through the LED and a current of 145mA flowing through the motor. Note that the current through the LED at full throttle in circuit 3 is approximately the same as the current through the LED in circuit 1. This demonstrates the amplifying power of the transistor to meet the current requirements of the component. Say the switch provides just enough current to power the LED; this would mean placing the motor in the same circuit would not receive enough current to power it. Transistors, however, can provide variable gains in current based on the demands of the components.  
 
 ## Conclusion
 
-Given these results, we can conclude that transistors are capable of functioning not only as simple switches, but also as current control devices. The switch capability was demonstrated in circuit 2 when the switch through the base of the transistor dictated whether or not current flowed through the collector. While we did have the measuring errors as described in the results, the variable gain/current control capability was still adequately demonstrated in circuits 3 and 4—especially circuit 4. As the motor began to spin at a faster rate, the current was an order of magnitude greater than the current through the LED. Overall, these demonstrations were extremely helpful in taking our knowledge of transistors beyond the classroom.
+Given these results, we can conclude that transistors are capable of functioning not only as simple switches, but also as current control devices. The switch capability was demonstrated in circuit 2 when the switch through the base of the transistor dictated whether or not current flowed through the collector. While we did have the measuring errors as described in the test procedures, the variable gain/current control capability was still adequately demonstrated in circuits 3 and 4—especially circuit 4. As the motor began to spin at a faster rate, the current was an order of magnitude greater than the current through the LED. Overall, these demonstrations were extremely helpful in taking our knowledge of transistors beyond the classroom.
