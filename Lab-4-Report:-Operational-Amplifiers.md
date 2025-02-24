@@ -122,6 +122,10 @@ We also found that the gain was slightly less when a negative voltage was the so
 
 Both the differentiating and integrating op-amps performed their expected functions. While it is difficult to visualize performance with the sine waves due to the slight phase shift in the oscilloscope and the similarity of the sine and cosine waveforms, the plots of the triangular and square waves beautifully showcase the mathematical power of the op-amps.
 
+As can be seen in Figure 13 depicting the triangle wave of the differentiating circuit, the points of the input triangle wave align with the near-vertical lines of the output wave, indicating a high rate of change in the input. When the input square wave in Figure 14 is constant, the output voltage is zero, indicating no change in voltage.
+
+In Figure 10 depicting the triangle waveform of the integrating circuit, the inflection points of the output wave align with the peak of the input triangles. In Figure 11 depicting the square waveform of the integrating circuit, the peaks of the output triangles align with the vertical jumps of the input square wave. This is exactly the opposite of what is seen in the differentiating circuit, which is expected since differentiation and integration are inverse operations.
+
 ## Conclusion
 
 This lab taught us how to not only build circuits with different operational amplifiers, but also how the different circuits varied with voltage gain and the voltage difference between what was going into the operational amplifier and what was coming out of the amplifier. This lab also involved using the oscilloscope and function generator and generating different waves to read the voltage gain for the low moderate and high gain circuits. Our results showed that the inverting amplifier changed the sign of the voltage from negative to positive and vice versa, and the voltage gain from the low moderate amplifier was 38 and the voltage gain for the high gain circuit was 1214. We noticed that both voltage gains measured were slightly smaller than the theoretical gain calculated.
