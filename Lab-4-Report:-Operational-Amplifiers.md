@@ -12,8 +12,11 @@ The main purpose of this lab was to be able to learn how operational amplifiers 
 ## Materials
 
 •	Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ
+
 •	Capacitors: 1nF and 100 nF
+
 •	A 10k trimmer potentiometer
+
 •	An LM741 Op Amp
 
 
@@ -46,8 +49,11 @@ Figure 4: Wiring for Circuit 5
 ### Test Equipment
 
 •	DC Power Supply (DCPS) x2
+
 •	Function Generator (F.G.)
+
 •	Digital Multimeter (DMM)
+
 •	Oscilloscope (O-scope)
 
 
@@ -78,9 +84,11 @@ The O-scope was also used to measure the input and output voltages of circuits 5
 ## Results 
 
 <img width="382" alt="image" src="https://github.com/user-attachments/assets/63058f1a-da16-4ad6-af46-8984780e8f17" />
+
 Table 1: Tabulation of voltage inputs, outputs, and gain for circuit 1
 
 <img width="384" alt="image" src="https://github.com/user-attachments/assets/f38c1f1f-4cc3-4a89-b50f-0fa782f7787d" />
+
 Graph 1: Voltage Output and Gain vs. Voltage Input
 
 ![BAE 310 Lab 4 Figure 9](https://github.com/user-attachments/assets/c4632dd3-3131-4f17-bad0-66ce96dc3885)
