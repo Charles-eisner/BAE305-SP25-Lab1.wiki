@@ -3,9 +3,11 @@
 # Lab 4: Operational Amplifiers
 
 By: Jake Miller, Charlier Eisner, and Kyler Kromer
-Turned in on 
+Turned in on 2/24/25
 
 ## Introduction
+
+The main purpose of this lab was to be able to learn how operational amplifiers can be used to construct basic amplifier and signal conditioning circuits. Another portion of this lab studies the limitations of Op-Amps. We wanted to build multiple circuits, such as inverting amplifying, low moderate, high gain circuits, voltage follower, and integrating and differentiating circuits. After these circuits were built, we measured the voltage output of the Op-Amp compared to the voltage that was input. We also calculated the voltage gain of the circuit. In this lab, the type of Op-Amp used was the LM741. In order to take the readings, we built the circuits and then used the DMM to take the voltage readings. The outcome of this lab was the different voltage readings and voltage gain. 
 
 ## Materials
 
@@ -72,37 +74,51 @@ Figure 8: Voltage reading on O-scope for Circuit 4
 
 The O-scope was also used to measure the input and output voltages of circuits 5 and 6, as seen in Figures 9-14. In circuit 5, the probe measuring the input was connected just after the F.G. and before R1, while the probe measuring the output was connected at the node downstream of the resistor, R2, and the capacitor, C1, in parallel. In circuit 6, the probe measuring the input voltage was connected just after the function generator and before C1. The probe measuring the output voltage was connected just after R2. The scales were adjusted for clarity and to ensure the input and outputs were on the same scale. For both circuits, the F.G. output was switched between sine, triangle, and square waves, and frequency and voltages was fluctuated to evaluate circuit behavior. The results are shown in Figure 9-14. 
 
+
+## Results 
+
+<img width="382" alt="image" src="https://github.com/user-attachments/assets/63058f1a-da16-4ad6-af46-8984780e8f17" />
+Table 1: Tabulation of voltage inputs, outputs, and gain for circuit 1
+
+<img width="384" alt="image" src="https://github.com/user-attachments/assets/f38c1f1f-4cc3-4a89-b50f-0fa782f7787d" />
+Graph 1: Voltage Output and Gain vs. Voltage Input
+
 ![BAE 310 Lab 4 Figure 9](https://github.com/user-attachments/assets/c4632dd3-3131-4f17-bad0-66ce96dc3885)
 Figure 9: Circuit 5 O-scope voltage reading for sine function
 
 ![BAE 310 Lab 4 Figure 10](https://github.com/user-attachments/assets/5a4eb669-3617-44a3-a6ce-199f82ba4862)
-Figure 10: Figure 5 O-scope voltage reading for triangle function
+Figure 10: Circuit 5 O-scope voltage reading for triangle function
 
 ![BAE 310 Lab 4 Figure 11](https://github.com/user-attachments/assets/f5334fec-cc4f-46c1-8994-49e673e030a7)
-Figure 11: Figure 5 O-scope voltage reading for square function
+Figure 11: Circuit 5 O-scope voltage reading for square function
 
 ![BAE 310 Lab 4 Figure 12](https://github.com/user-attachments/assets/9dfee75e-b7ca-4394-9ba7-b28236389746)
-Figure 12: Figure 6 O-scope voltage reading for sine function
+Figure 12: Circuit 6 O-scope voltage reading for sine function
 
 ![BAE 310 Lab 4 Figure 13](https://github.com/user-attachments/assets/fe7b4645-2794-4303-bb58-ec43693de3c7)
-Figure 13: Figure 6 O-scope voltage reading for triangle function
+Figure 13: Circuit 6 O-scope voltage reading for triangle function
 
 ![BAE 310 Lab 4 Figure 14](https://github.com/user-attachments/assets/6aa46cee-fa6d-4ff6-99b7-811dcb91e5bf)
 Figure 14: Figure 6 O-scope voltage reading for square function
-
-## Results 
 
 ## Discussion
 
 ### Inverting Op-Amp Performance
 
+When testing the moderate gain and high gain inverting op-amps, we found the measured gain to be less than the theoretical gain for both of the circuits. For the moderate gain circuit, the measured value was 38, while the theoretical gain was 40.24. In the high gain circuit, the measured value was 1214, while the theoretical gain was 1500. This discrepancy is likely due to real-world op-amp behavior vs. ideal op-amp behavior. The formulas associated with theoretical gain make several assumptions about the op-amp, such as infinite input impedance and zero output impedance, thus no current will flow through- the op amp. In reality, there is high input impedance, but not infinite. Consequently, some current will flow through the op-amp and reduce the gain. This is exacerbated in the high gain circuit, as the 1.5M resistor competes with the resistance of the op-amp.
+
+We also found that the gain was slightly less when a negative voltage was the source, which may be attributed to the accuracy of the LM741. Modern op-amps have better symmetry.
 
 
 ### Differentiating and Integrating Op-Amp Performance
 
+Both the differentiating and integrating op-amps performed their expected functions. While it is difficult to visualize performance with the sine waves due to the slight phase shift in the oscilloscope and the similarity of the sine and cosine waveforms, the plots of the triangular and square waves beautifully showcase the mathematical power of the op-amps.
+
 ## Conclusion
 
-<img width="16" alt="image" src="https://github.com/user-attachments/assets/d33043eb-422d-4f17-87b6-482c1244e167" />
+This lab taught us how to not only build circuits with different operational amplifiers, but also how the different circuits varied with voltage gain and the voltage difference between what was going into the operational amplifier and what was coming out of the amplifier. This lab also involved using the oscilloscope and function generator and generating different waves to read the voltage gain for the low moderate and high gain circuits. Our results showed that the inverting amplifier changed the sign of the voltage from negative to positive and vice versa, and the voltage gain from the low moderate amplifier was 38 and the voltage gain for the high gain circuit was 1214. We noticed that both voltage gains measured were slightly smaller than the theoretical gain calculated.
+
+This lab did a great job overall of teaching us how to build different circuits with the LM741 Operational Amplifier which involves principles we may see in the future in our career when working with circuits. It also allows us to experiment and see how the voltage gain differs with the actual measured gain compared to the theoretical value.
 
 
 
