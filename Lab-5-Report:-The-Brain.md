@@ -2,7 +2,7 @@
 
 Written By: Jake Miller & Charlie Eisner
 
-Turned in on
+Turned in on 3/4/2025
 
 ## Intro
 
@@ -29,7 +29,7 @@ In this lab, we took another step further into modern circuitry by experimenting
 
 To better understand the functions of a microcontroller, multiple circuits were constructed using the many ports on the controller. Additionally, codes written through Arduino IDE were uploaded to the microcontroller, the RedBoard (which is an Arduino Uno), to control the circuit. The RedBoard connected to the computer through a USB connection that was supplied in the SparkFun kit. This connection was utilized for all circuits. Arduino IDE was set up already on the computer, so the preliminary step to establish connection between the board and the computer were not needed. The connection, however, did experience some interruptions, so the connection was at times reset by unplugging and re-plugging. In Arduino IDE, the connection could be reestablished by navigating to tools-> board-> board manager, then selecting the correct Arduino and port. 
 
-The first circuit consisted of a resistor and LED in series. Wired into a breadboard, the 330 resistor and LED connected to red and black rails through wires, as seen in previous lab and the resistor and LED shared a breadboard column at one end only to place them is series. The red rail connected to digital pin 13 on the RedBoard, and the black rail was connected to ground. For circuit 1, see Figure 1. Circuit 1 was accompanied by a prewritten code supplied by Arduino IDE. This code, “blink” was downloaded onto the computer by following the path file-> examples-> basic-> blink, then uploaded onto the RedBoard. 
+The first circuit consisted of a resistor and LED in series. Wired into a breadboard, the 330 resistor and LED connected to red and black rails through wires, as seen in the previous lab and the resistor and LED shared a breadboard column at one end only to place them is series. The red rail connected to digital pin 13 on the RedBoard, and the black rail was connected to ground. For circuit 1, see Figure 1. Circuit 1 was accompanied by a prewritten code supplied by Arduino IDE. This code, “blink” was downloaded onto the computer by following the path file-> examples-> basic-> blink, then uploaded onto the RedBoard. 
 
 ![BAE 305 Lab 5 Figure 1](https://github.com/user-attachments/assets/5c5a5ee3-166b-4e1a-a69f-193258bd1be1)
 
@@ -61,7 +61,7 @@ Figure 4: Schematic highlighting the changes made to make circuit 2 to make circ
 
 ### Test Procedures
 
-Each circuit had a unique set of procedures, designed to highlight the capabilities of the Arduino and the integration of code into the circuit. Circuit 1 used a pre-built code called blink. To incorporate the code into the Redboard, the Redboard was connected to the computer via a USB connection. The code could then be uploaded from Arduino IDE where it was compiled and sent to the Redboard. The code would then run continuously in a loop until new code was uploaded or the circuit was disrupted. After the original blink code was run without alterations, the code was modified by reducing the delay time between each on off cycle. This resulted in an increased blink speed. The reducing of the blink speed continued until the on off cycle was so fast that it appeared to be constantly on. The delay time necessary to achieve the constant light was recorded in Results.  
+Each circuit had a unique set of procedures, designed to highlight the capabilities of the Arduino and the integration of code into the circuit. Circuit 1 used a pre-built code called blink. To incorporate the code into the Redboard, the Redboard was connected to the computer via a USB connection. The code could then be uploaded from Arduino IDE where it was compiled and sent to the Redboard. The code would then run continuously in a loop until new code was uploaded or the circuit was disrupted. After the original blink code was run without alterations, the code was modified by reducing the delay time between each on-off cycle. This resulted in an increased blink speed. The reducing of the blink speed continued until the on-off cycle was so fast that it appeared to be constantly on. The delay time necessary to achieve the constant light was recorded in Results.  
 
 The code for circuit 2 required some changes before it was capable of using the analog inputs of the potentiometer to control the blink speed of the LED. Starting with the analog read serial code, the blink code was copied and pasted over into the code, with the set up and loop portions of the code remaining in their prospective sections. Then, the delay times on the LED blink were changed from a coded number to the analog read variable “sensorValue”. This allowed for the received sensor value to directly control the blink on off cycle time. This code was uploaded to the Redboard to be applied to the circuit. Once uploaded, the circuit continually read serial inputs and controlled the LED accordingly. In the Arduino IDE, under the tools tab, “serial monitor” was selected, which opened a display reading out the serial values as they were received. For the circuit 2 code, see Figure 5. 
 
@@ -81,6 +81,9 @@ Lastly, circuit 4 utilized pulse with modulation (PWM) to control the LED. Again
 
 Figure 7: Code for circuit 4
 
+
+## Results
+
 ![BAE 305 Lab 5 Figure 8](https://github.com/user-attachments/assets/9f2c0a28-6aa9-4fbe-a39b-4f466b397a5f)
 
 Figure 8: O-scope read for circuit 4 with large duty cycle
@@ -89,9 +92,26 @@ Figure 8: O-scope read for circuit 4 with large duty cycle
 
 Figure 9: O-scope read for circuit 4 with small duty cycle
 
-## Results
-
 ## Discussion
+
+### Controlling Delay on the LED
+
+When adjusting the delay between blinks in the first part of the lab, we found we were unable to distinguish between blinks at a delay speed of approximately 10ms. This made the LED appear to always be on, while it was still blinking very rapidly. This persistence of vision is exploited frequently in our lives. A simple example would be in filmography, especially in older films when the movie was played by showing a series of pictures very rapidly, causing us to perceive motion. LEDs, and almost all other digital devices we use each day, use this same concept.
+
+### Analog Vs. Digital Signals
+
+There are essentially two types of signals: analog and digital. Analog signals are considered continuous and become infinitesimally more accurate down to the quantum level. For example, temperature can be measured as an analog signal. Depending on the thermometer quality, you can continue to measure temperature to thousands of decimal places. The same is true for measuring speed or time. In digital signals, however, there are essentially only two options: on or off. While these signals are discrete values, they can be translated to analog signals and vice versa to optimize the flow of information.
+
+This can be seen in the serial monitor in part 2 of the lab when controlling the LED with the potentiometer. The Arduino has a 10-bit analog-to-digital converter (ADC) that functions on a 0-1023 scale, per Electronic Wings (https://www.electronicwings.com/arduino/adc-in-arduino) Essentially, there are 1023 discrete digital values that the Arduino can describe relative to an analog source. When the LED was receiving all 5 volts from the Arduino, the serial monitor read 1023--its maximum value. This corresponded to 1023 milliseconds between blinks. When receiving 0 volts, the monitor read 0--its lowest value. This corresponded to 0 milliseconds between blinks.
+
+### Photoresistor and LED
+
+When controlling the LED with the photoresistor in part 3 of the lab, we found the LED responded immediately to the changes in light. This is because the photoresistor essentially functioned as a potentiometer. As the amount of ambient light decreased, the serial monitor reading immediately decreased proportionally, which turned on the LED and indicated less resistance in the photoresistor. When increasing the ambient light, the serial monitor immediately increased in value as the resistance of the photoresistor increased, turning on the LED.
+
+### Pulse Width Modulation
+
+When controlling the brightness of the LED with the potentiometer in the final part of the lab, we were able to visually see how analog values are actually represented by digital signals via pulse width modulation (PWM). PWM allows the output to be a value between being completely on and completely off by rapidly turning the system on and off with a duty cycle that results in a desired average value. This behavior is shown by the Oscope in Figures 8 and 9.
+
 
 ## Conclusion
 
