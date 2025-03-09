@@ -1,5 +1,9 @@
 # Laboratory 6 Report, BAE 305, Spring 2025
 
+Written By: Jake Miller & Charlie Eisner
+
+Turned in on 3/9/2025
+
 ## Intro
 
 The primary goal of this lab was to experiment with the SparkFun ultrasonic sensor and understand it’s potential applications by integrating it into a program controlling two motors. To begin, the sensor circuit was set up and a provided code was used to test it. The sensor readings were compared to physical measurements with a ruler to test accuracy. The sensor was found to overestimate the difference by a small amount. Next, a circuit with a motor driver controlling two motors was constructed, and a provided code was used to test them. This code was then modified to allow for speed control and sensor integration. After extensive troubleshooting of the code, we found success in our final circuit. 
