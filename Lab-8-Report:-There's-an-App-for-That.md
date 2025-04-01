@@ -2,7 +2,7 @@
 
 Written By Charlie Eisner and Jake Miller
 
-Turned in 
+Turned in April 1, 2025
 
 ## Introduction
 
@@ -10,35 +10,35 @@ The purpose of this lab was to introduce us to the concept of app development, w
 
 ## Materials
 
-•	Computer running Arduino IDE and Chrome
+* Computer running Arduino IDE and Chrome
 
-•	Android phone with MIT AI2 companion app installed
+* Android phone with MIT AI2 companion app installed
 
-•	Sparkfun
+* Sparkfun
 
-   o	   RedBoard
+  * RedBoard
 
-   o	   Ultrasonic sensor
+  * Ultrasonic sensor
 
-   o	   Two motors
+  * Two motors
 
-   o	   Plastic wheels
+  * Plastic wheels
 
-   o	   Motor driver
+  * Motor driver
 
-   o	   Battery pack
+  * Battery pack
 
-•	Adaptor cable to connect the phone to the RedBoard
+* Adaptor cable to connect the phone to the RedBoard
 
-•	HC-05 Bluetooth UART module
+* HC-05 Bluetooth UART module
 
-•	Binder clip
+* Binder clip
 
-•	Velcro 
+* Velcro 
 
-•	Scissors
+* Scissors
 
-•	4 AA batteries
+* 4 AA batteries
 
 
 ## Methods
