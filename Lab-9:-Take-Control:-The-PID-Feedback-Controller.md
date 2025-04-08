@@ -225,6 +225,8 @@ Figure 2: C++ code in Arduino IDE controlling the motors
 
 This lab proved to be quite difficult for us, as a robust, consistent PID controller was never fully attained. There are a few reasons we may have had difficulty, but the primary obstacle was tuning the PID.  We believe a better understanding of the theory would have been useful for tuning. While we understood the meaning of each term, and the calculus associated with them, applying the principles and considering the interactions between the terms was not as intuitive as anticipated, and no particular algorithm was followed to determine the interaction. All the constant values—Kp, Ki, and Kd—were first set to 1. From there, these were randomly adjusted one at a time, but we were not sure what the appropriate range for these values should have been (ex. 1 < K < 10 or 20 < K < 200). To approach tuning the correct way, the PID Lecture PowerPoint should have been referenced---particularly Slide 24, shown below in Table 1. 
 
+![image](https://github.com/user-attachments/assets/550c7672-bde4-47b5-8dd8-7691e8bfb7b1)
+
 Table 1: Constant relations for manual PID tuning
 
 Another obstacle we faced was the mapping function. As mentioned in the procedures, we experimented with a wide range of values, originally mapping from –255 to 255, and eventually ending with 130-255. This function was not well understood, but finding the proper range for output operation would perhaps have allowed for a better balance between aggressive and fine movements. 
