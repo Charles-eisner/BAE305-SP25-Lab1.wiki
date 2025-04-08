@@ -2,17 +2,41 @@
 
 Written by Jake Miller and Charlie Eisner
 
-Turned in on
+Turned in on 4/8/2025
 
 ## Introduction
 
+The purpose of this lab was to experiment with the performance-integral-derivative (PID) feedback controller theory developed in lecture. Using the remote control car developed in previous labs, we attempted to design a PID system that allows the car to smoothly arrive at a set distance from a designated surface, regardless of starting position. To do this, a custom PID library was imported to Arduino IDE, and our previous controller code was modified to respond to logic statements involving the PID variables. 
+
 ## Materials
+
+* Computer with Arduino IDE and Chrome 
+
+* SparkFun Inventor’s Kit 
+
+* RedBoard 
+
+* Motor driver 
+
+* Two Motors 
+
+* Ultrasonic sensor 
+
+* Two plastic wheels 
+
+* Battery pack 
+
+* Binder clip 
 
 ## Methods
 
 ### Assembly Procedures
 
 ### Test Materials
+
+* Arduino IDE 
+
+* Clipboard  
 
 ### Test Procedures
 
@@ -199,7 +223,16 @@ Figure 2: C++ code in Arduino IDE controlling the motors
 
 ## Discussion
 
+This lab proved to be quite difficult for us, as a robust, consistent PID controller was never fully attained. There are a few reasons we may have had difficulty, but the primary obstacle was tuning the PID.  We believe a better understanding of the theory would have been useful for tuning. While we understood the meaning of each term, and the calculus associated with them, applying the principles and considering the interactions between the terms was not as intuitive as anticipated, and no particular algorithm was followed to determine the interaction. All the constant values—Kp, Ki, and Kd—were first set to 1. From there, these were randomly adjusted one at a time, but we were not sure what the appropriate range for these values should have been (ex. 1 < K < 10 or 20 < K < 200). To approach tuning the correct way, the PID Lecture PowerPoint should have been referenced---particularly Slide 24, shown below in Table 1. 
 
+Table 1: Constant relations for manual PID tuning
+
+Another obstacle we faced was the mapping function. As mentioned in the procedures, we experimented with a wide range of values, originally mapping from –255 to 255, and eventually ending with 130-255. This function was not well understood, but finding the proper range for output operation would perhaps have allowed for a better balance between aggressive and fine movements. 
+
+ 
+
+Finally, issues with the ultrasonic sensor may have led to error as well. While the sensor is relatively consistent, any abnormal fluctuation in its behavior may have led to error in the PID response. The increase in sensor refresh rate may have increased the rate of error.  
 
 ## Conclusion
 
+In summary, we were able to set up a PID system meeting the lab’s criteria for success, but relative to perfection, it had considerable error due to inefficient tuning methodology. This was displayed by inconsistent responses when the robot moved forward vs. backward, and an overshoot that was never fully fixed. Regardless, we gained a better understanding of how PID works and how it is implemented throughout this process. This is a high-yield concept, as it is a way to model how humans think and respond in a system application. It will likely be implemented in future projects, such as senior design projects. 
