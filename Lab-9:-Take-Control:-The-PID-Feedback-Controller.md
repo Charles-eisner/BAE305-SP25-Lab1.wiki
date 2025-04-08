@@ -32,6 +32,11 @@ The purpose of this lab was to experiment with the performance-integral-derivati
 
 ### Assembly Procedures
 
+This lab utilizes the robot car set up from the previous labs (lab 6 and lab 8). The robot car was set up the same way as the lab 8 robot without the HC-05. While the robot was deconstructed between labs, the robot was reassembled using the previous lab procedures. The car consisted of two motors attached via Velcro to the bottom of the base plate wired to the RedBoard through the motor driver, an ultrasonic sensor facing the front of the car (facing outward above the wheels), and a binder clip attached to the opposite side of the base plate to prevent drag. For a more detailed description of the car’s wiring, please refer back to lab 6 and lab 8 assembly procedures. The full assembly used in this lab can be found in Figure 1.
+
+![BAE 305 Lab 9 Figure 1](https://github.com/user-attachments/assets/f3f1bf81-22fc-4b5a-9ee0-df6f05b96e37)
+Figure 1: Full constructed RedBoard robot
+
 ### Test Materials
 
 * Arduino IDE 
@@ -39,6 +44,13 @@ The purpose of this lab was to experiment with the performance-integral-derivati
 * Clipboard  
 
 ### Test Procedures
+
+The goal of this lab was to use PID controls to move the robot. To do so, PID first needed to be incorporated into the lab 6 Arduino IDE code. The PID library needed to be downloaded to the IDE, which was done so in Library manager. The PID_V2 library by Brett Beauregard was selected. The lab 6 code was then adjusted by the inclusion of code provided in the lab manual written by Dr. Jarro. At the top of the code, “(#include <PID_V2.h>)” was added to include the functions of the PID library.  Before the setup loop, “setpoint”, “measurement”, “output”, “Kp”, “Ki”, and “Kd” were initialized as doubles. The line “PID myPID(&measurement, &output, &setpoint, Kp, Ki, Kd, DIRECT);” was also added. Within the setup loop, additional code was added – “myPID.SetTunings(Kp, Ki, Kd);” and “myPID.SetMode(AUTOMATIC);” – in separate lines. Lastly, the line “myPID.Compute();” was added to the void loop. This line computes the output based on the error and PID coefficient values. The code was then run to test to see the new code had been properly integrated into the existing code.
+
+Once the code ran and the coefficient values could be read, the code needed to be further modified so that it could control the car’s movement. To accomplish this, the motor movements needed to be controlled by the PID output. To accomplish this, the map function was used. The map function converted the value of the output to a motor speed that could then be read by the motor. Initially there were issues with this as the output would always compute 0 even at non-zero errors. It was found that if all the coefficients are 0, the output will also be zero. Once the proportion coefficient was set to a non-zero value the mapped function worked. The direction of the motors was determined by an if statement. When the error was greater than 0 the motors ran backward, and when the error was less than 0 the motors ran forward. The full logic for the code within the void loop ran as follows: 1. Measure the distance 2. Calculate the PID output (also calculates error) 3. Map the output value to the motor value 4. Check sign on error, determines which if statement runs 5. Motor runs speed determined by mapped PID output until loop repeats.
+
+Once the code moved the car, it was important to refine the code to more finely control the movements of the car. This proved difficult. Changing the values of the PID coefficients would change the output value at a given error, changing the speed the robot moved and the amount it would overshoot. The range of values for the output value was also unknown, which was altered within the map function. Initially, the output range was mapped as -255 to 255. This led to the robot always moving quickly and overshooting. After many adjustments to all three coefficients the function could not be balanced, and the robot would not stop oscillating over the set distance value. The output range was therefore changed to 130-255. This resulted in a fast backward speed but very slow forward speed. After adjusting the coefficients, most notably increasing the Kp value, the robot would stop on the correct designated distance and completed the task well enough to be determined adequate by Dr. Jarro. To see the fully completed code with the final coefficient settings, see Figure 2 in Results.
+
 
 ## Results
 
